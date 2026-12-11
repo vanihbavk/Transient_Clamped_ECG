@@ -1,0 +1,22 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.zip
+src/profiling/profile_harness
+
+# Manuscript, preprint, and local archive directories (excluded from code repository)
+paper/
+archive/
+
+# PhysioNet cached datasets (auto-downloaded via wfdb on first run)
+data/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz

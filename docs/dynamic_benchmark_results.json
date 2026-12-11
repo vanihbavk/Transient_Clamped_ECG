@@ -1,0 +1,355 @@
+{
+  "dynamic_plant_benchmarks": {
+    "nlms_def": {
+      "delta_snr_mean": 5.300217433325552,
+      "delta_snr_std": 2.11033256171897,
+      "rho_r_mean": 96.27696378003841,
+      "rho_r_std": 1.350708493992867,
+      "r_qrs_mean": 0.9910139706571448,
+      "duty_mean": 0.0
+    },
+    "nlms_tuned_002": {
+      "delta_snr_mean": 7.4748584446064275,
+      "delta_snr_std": 0.7915779193635851,
+      "rho_r_mean": 99.41943486824134,
+      "rho_r_std": 0.9149003345532429,
+      "r_qrs_mean": 0.9973280430747707,
+      "duty_mean": 0.0
+    },
+    "nlms_clamped_002": {
+      "delta_snr_mean": 7.68451196270027,
+      "delta_snr_std": 0.5636900553153773,
+      "rho_r_mean": 99.70733581166698,
+      "rho_r_std": 0.8715593758463241,
+      "r_qrs_mean": 0.9974515052182874,
+      "duty_mean": 0.0
+    },
+    "nlms_tuned_005": {
+      "delta_snr_mean": 8.173555198635478,
+      "delta_snr_std": 1.2805730823388148,
+      "rho_r_mean": 98.93777248592288,
+      "rho_r_std": 0.6781679157854694,
+      "r_qrs_mean": 0.9971392766877102,
+      "duty_mean": 0.0
+    },
+    "nlms_clamped_amp": {
+      "delta_snr_mean": 9.143442236571916,
+      "delta_snr_std": 1.2599206522473843,
+      "rho_r_mean": 99.67517294795134,
+      "rho_r_std": 0.6149957269539015,
+      "r_qrs_mean": 0.997689018708299,
+      "duty_mean": 0.0
+    },
+    "kwong": {
+      "delta_snr_mean": 5.808531642291155,
+      "delta_snr_std": 1.191644399619629,
+      "rho_r_mean": 98.87353049222493,
+      "rho_r_std": 0.8430401070044876,
+      "r_qrs_mean": 0.9953183081372762,
+      "duty_mean": 0.0
+    },
+    "amplitude_gate": {
+      "delta_snr_mean": 6.2622440961654915,
+      "delta_snr_std": 3.0824773704913246,
+      "rho_r_mean": 100.40281339638526,
+      "rho_r_std": 1.2857307894290002,
+      "r_qrs_mean": 0.994315681310443,
+      "duty_mean": 0.0
+    },
+    "random_clamp": {
+      "delta_snr_mean": 3.7361010550821296,
+      "delta_snr_std": 1.9819114850507273,
+      "rho_r_mean": 93.86609527825227,
+      "rho_r_std": 2.0935053385512807,
+      "r_qrs_mean": 0.9822274464070059,
+      "duty_mean": 0.0
+    },
+    "imu_curv": {
+      "delta_snr_mean": 6.089962969873928,
+      "delta_snr_std": 0.6383801104941784,
+      "rho_r_mean": 99.72558786880779,
+      "rho_r_std": 0.7414476530984795,
+      "r_qrs_mean": 0.997108481318931,
+      "duty_mean": 10.63952380952381
+    },
+    "imu_fd": {
+      "delta_snr_mean": 6.10180022679905,
+      "delta_snr_std": 0.642297325556196,
+      "rho_r_mean": 99.75371714829376,
+      "rho_r_std": 0.8153073760251596,
+      "r_qrs_mean": 0.997097620509489,
+      "duty_mean": 11.455238095238096
+    },
+    "imu_amp": {
+      "delta_snr_mean": 6.176482017647048,
+      "delta_snr_std": 0.690477991512441,
+      "rho_r_mean": 99.78762854408441,
+      "rho_r_std": 0.7351792453582534,
+      "r_qrs_mean": 0.997240593082595,
+      "duty_mean": 4.865238095238095
+    },
+    "plain_rls": {
+      "delta_snr_mean": 9.584033218836842,
+      "delta_snr_std": 0.5336519697161347,
+      "rho_r_mean": 99.4472798652406,
+      "rho_r_std": 0.7728412926073904,
+      "r_qrs_mean": 0.9972947407298832,
+      "duty_mean": 0.0
+    },
+    "clamped_rls": {
+      "delta_snr_mean": 10.044307632850478,
+      "delta_snr_std": 1.5670256920777024,
+      "rho_r_mean": 99.24705330160603,
+      "rho_r_std": 1.1440973111242665,
+      "r_qrs_mean": 0.9922749492199561,
+      "duty_mean": 0.0
+    },
+    "clamped_rls_099": {
+      "delta_snr_mean": 10.967567601962767,
+      "delta_snr_std": 1.4491293794752467,
+      "rho_r_mean": 99.4050679721319,
+      "rho_r_std": 0.8358068943000908,
+      "r_qrs_mean": 0.9951415854646829,
+      "duty_mean": 0.0
+    },
+    "wilcoxon_curv_vs_nlms": {
+      "stat": 5.0,
+      "p_value": 0.001220703125
+    },
+    "wilcoxon_amp_vs_nlms": {
+      "stat": 5.0,
+      "p_value": 0.001220703125
+    },
+    "wilcoxon_amp_vs_clamped": {
+      "stat": 0.0,
+      "p_value": 0.0001220703125
+    },
+    "wilcoxon_clamp_vs_tuned_nlms": {
+      "stat": 2.0,
+      "p_value": 0.0003662109375
+    },
+    "wilcoxon_clamp_vs_tuned_002": {
+      "stat": 21.0,
+      "p_value": 0.0494384765625
+    },
+    "wilcoxon_clamp_vs_def_nlms": {
+      "stat": 0.0,
+      "p_value": 0.0001220703125
+    },
+    "nlms_grid_sweep": {
+      "grid": {
+        "0.001": 6.19,
+        "0.002": 7.47,
+        "0.005": 8.17,
+        "0.01": 7.19,
+        "0.02": 5.3,
+        "0.05": 2.73
+      },
+      "best_mu": 0.005,
+      "best_delta_snr": 8.17
+    }
+  },
+  "stress_tests": {
+    "S0": {
+      "description": "Stationary S0 (0 dB input SNR)",
+      "nlms": 5.5708404291813665,
+      "nlms_tuned": 10.767553284225068,
+      "nlms_clamped": 13.089942714815228,
+      "nlms_curv": 12.548114811100417,
+      "nlms_clamped_duty": 4.3690476190476195,
+      "nlms_curv_duty": 8.49095238095238,
+      "kwong": 7.843480794983257,
+      "rls": 15.694960473960831,
+      "imu_only": 9.170527458961027,
+      "curv": 8.926891608174795,
+      "amp": 8.701923665839324,
+      "amp_005": 12.10053852511268,
+      "diff": 8.66395299584581,
+      "curv_duty": 8.49095238095238,
+      "amp_duty": 4.3690476190476195,
+      "diff_duty": 9.453333333333333,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      }
+    },
+    "S1": {
+      "description": "S1: Nonlinear coupling + tap drift",
+      "nlms": 5.138361578456604,
+      "nlms_tuned": 8.73845896216618,
+      "nlms_clamped": 10.052260341174202,
+      "nlms_curv": 9.726797726826538,
+      "nlms_clamped_duty": 5.035714285714286,
+      "nlms_curv_duty": 9.223333333333334,
+      "kwong": 6.459913477232142,
+      "rls": 11.19091584373959,
+      "imu_only": 7.116270019972862,
+      "curv": 6.936548134485344,
+      "amp": 6.739198960495707,
+      "amp_005": 8.931401495496635,
+      "diff": 6.763121692547529,
+      "curv_duty": 9.223333333333334,
+      "amp_duty": 5.035714285714286,
+      "diff_duty": 10.109047619047617,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 17.0,
+        "p_value": 0.0245361328125
+      }
+    },
+    "S2": {
+      "description": "S2: 50% artifact power unseen by reference",
+      "nlms": 0.12781616848846894,
+      "nlms_tuned": 1.8719585923096125,
+      "nlms_clamped": 2.068187550324528,
+      "nlms_curv": 1.9372698849002048,
+      "nlms_clamped_duty": 4.4714285714285715,
+      "nlms_curv_duty": 8.101428571428572,
+      "kwong": 1.1531831816012506,
+      "rls": 2.6702240318726815,
+      "imu_only": 2.397466299269151,
+      "curv": 2.3740084224169005,
+      "amp": 2.34844326116716,
+      "amp_005": 2.5778058702464315,
+      "diff": 2.3426138088383275,
+      "curv_duty": 8.101428571428572,
+      "amp_duty": 4.4714285714285715,
+      "diff_duty": 9.453809523809523,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 9.0,
+        "p_value": 0.0040283203125
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      }
+    },
+    "S3": {
+      "description": "S3: Harsh (S1 + S2 + Noisy sensor 0.3)",
+      "nlms": 2.081616233361539,
+      "nlms_tuned": 2.78836853052315,
+      "nlms_clamped": 2.8946988989695934,
+      "nlms_curv": 2.8313474631953546,
+      "nlms_clamped_duty": 4.757142857142857,
+      "nlms_curv_duty": 8.250000000000002,
+      "kwong": 2.1859066305705075,
+      "rls": 3.0420736202078578,
+      "imu_only": 2.743421477890633,
+      "curv": 2.7319108378433192,
+      "amp": 2.7163029316765184,
+      "amp_005": 2.9702394129089558,
+      "diff": 2.717263410963905,
+      "curv_duty": 8.250000000000002,
+      "amp_duty": 4.757142857142857,
+      "diff_duty": 9.534285714285716,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 7.0,
+        "p_value": 0.0023193359375
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 30.0,
+        "p_value": 0.172607421875
+      }
+    },
+    "S4": {
+      "description": "S4: Unreferenced EMG (NSTDB ma at 6 dB)",
+      "nlms": 3.5356930522773675,
+      "nlms_tuned": 5.661079319362893,
+      "nlms_clamped": 6.113591212893918,
+      "nlms_curv": 5.879271693587614,
+      "nlms_clamped_duty": 4.928095238095238,
+      "nlms_curv_duty": 37.857619047619046,
+      "kwong": 4.596675240525796,
+      "rls": 6.487022624014694,
+      "imu_only": 5.2135887430561585,
+      "curv": 4.6951742574844095,
+      "amp": 5.0444531381941475,
+      "amp_005": 5.955797269180832,
+      "diff": 4.653387887482895,
+      "curv_duty": 37.857619047619046,
+      "amp_duty": 4.928095238095238,
+      "diff_duty": 34.88333333333333,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 13.0,
+        "p_value": 0.0107421875
+      }
+    },
+    "S5": {
+      "description": "S5: Severe unreferenced EMG (NSTDB ma at 0 dB)",
+      "nlms": 1.7542725082902226,
+      "nlms_tuned": 2.6348131421469887,
+      "nlms_clamped": 2.761507311453244,
+      "nlms_curv": 2.668252794137537,
+      "nlms_clamped_duty": 5.355714285714284,
+      "nlms_curv_duty": 54.71857142857143,
+      "kwong": 2.1503142422024877,
+      "rls": 2.836857257514546,
+      "imu_only": 2.5020795755434357,
+      "curv": 2.1926921935850556,
+      "amp": 2.440454798834758,
+      "amp_005": 2.7361233197853054,
+      "diff": 2.1863330502322134,
+      "curv_duty": 54.71857142857143,
+      "amp_duty": 5.355714285714284,
+      "diff_duty": 52.21380952380952,
+      "wilcoxon_clamp_vs_tuned": {
+        "stat": 0.0,
+        "p_value": 0.0001220703125
+      },
+      "wilcoxon_clamp_vs_rls": {
+        "stat": 35.0,
+        "p_value": 0.2957763671875
+      },
+      "p_val_amp_vs_curv": 0.0001220703125,
+      "p_val_standalone_amp_vs_curv": 0.0006103515625
+    }
+  },
+  "gate_statistics": {
+    "duty_cycle_pct": 8.8,
+    "beat_recall_pct": 85.6,
+    "precision_pct": 64.9,
+    "total_beats": 541,
+    "detected_beats": 463
+  },
+  "biopotential_gated_noise_sweep": {
+    "0.08": {
+      "plain_rls_mean": 16.04212709315711,
+      "clamped_e_mean": 19.052098699841395,
+      "clamped_d_mean": 18.152850399734284,
+      "duty_e_mean": 7.613333333333334,
+      "duty_d_mean": 4.575238095238096
+    },
+    "0.25": {
+      "plain_rls_mean": 12.899418020779253,
+      "clamped_e_mean": 13.926189666690673,
+      "clamped_d_mean": 13.635075599112822,
+      "duty_e_mean": 7.269523809523809,
+      "duty_d_mean": 4.575238095238096
+    },
+    "0.5": {
+      "plain_rls_mean": 9.707581154217719,
+      "clamped_e_mean": 10.110721368168665,
+      "clamped_d_mean": 9.989281876371908,
+      "duty_e_mean": 7.063809523809525,
+      "duty_d_mean": 4.575238095238096
+    },
+    "1.0": {
+      "plain_rls_mean": 6.3818001994860465,
+      "clamped_e_mean": 6.5779946574853225,
+      "clamped_d_mean": 6.5440330782400284,
+      "duty_e_mean": 6.655238095238095,
+      "duty_d_mean": 4.575238095238096
+    }
+  }
+}
